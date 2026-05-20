@@ -1,0 +1,47 @@
+@use 'variables' as *;
+
+.mobile {
+  display: none;
+}
+
+.relative {
+  position: relative;
+}
+
+header {
+  height: vw(80);
+  background-color: cadetblue;
+  margin-block: vw(5);
+}
+
+footer {
+  display: flex;
+  align-items: center;
+  font-size: vw(18);
+  line-height: vw(20);
+  font-weight: 500;
+  color: #fff;
+  padding: 0 vw(15);
+  margin-top: vw(5);
+  height: vw(80);
+  background-color: brown;
+}
+
+.demo {
+  font-size: vw(25);
+  line-height: vw(30);
+  text-align: center;
+  padding: vw(20);
+  background-color: beige;
+  margin-bottom: vw(5);
+}
+
+.demo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: vw(5);
+  height: vw(500);
+  .item {
+    background-color: coral;
+  }
+}
